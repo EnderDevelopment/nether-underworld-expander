@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Soulkeeper Underworld Resources",
+    "description": "Visuals for the Soulkeeper Underworld add-on: fog and sky of the deeper void.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    }
+  ]
+}

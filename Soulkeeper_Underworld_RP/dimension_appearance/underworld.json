@@ -1,0 +1,13 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:dimension_appearance": {
+    "description": {
+      "identifier": "soulkeeper:underworld"
+    },
+    "components": {
+      "minecraft:fog_identifier": "minecraft:fog_void",
+      "minecraft:sky_color": "#05010d",
+      "minecraft:cloud_color": "#0a0118"
+    }
+  }
+}

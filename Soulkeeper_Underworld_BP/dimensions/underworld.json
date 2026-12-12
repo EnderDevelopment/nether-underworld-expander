@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.60",
+  "description": {
+    "identifier": "soulkeeper:underworld"
+  },
+  "components": {
+    "minecraft:dimension": {
+      "height_range": { "min": -128, "max": 320 }
+    },
+    "minecraft:ambient_light": 0.0,
+    "minecraft:has_skylight": false,
+    "minecraft:has_ceiling": false,
+    "minecraft:ultrawarm": false,
+    "minecraft:coordinate_scale": 1.0,
+    "minecraft:infiniburn": "#minecraft:infiniburn_overworld"
+  }
+}
